@@ -19,6 +19,7 @@
         margin: 0;
         padding: 0;
         box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
       }
 
       body {
@@ -31,10 +32,67 @@
         margin-top: 16px;
         color: rgb(55, 65, 81);
       }
-
-      .author-info a {
-        text-decoration: none;
+      
+      /*main Container */
+      .container {
+        height: 100vh;
+        width: 100%;
+        background-color: rgb(19, 184, 184);
+        border-radius: 20px;
+        place-items: center;
       }
+
+
+      .header{
+        text-align: center;
+        background-color: red;
+        width: 40%;
+        justify-items: center;
+        place-items: center;
+        margin-bottom: 30px;
+      }
+
+      h1{
+        font-size: 35px;
+      }
+
+      .image{
+        background-color: yellow;
+        width: 70%;
+      }
+
+
+      .sub{
+        place-self: center;
+      }
+
+
+      img{
+        border-radius: 15px;
+      }
+
+      .svg{
+        margin-top: 30px;
+      }
+
+      .one{
+        display: flex;
+        gap: 50px;
+      }
+
+      
+      .two{
+        display: flex;
+        gap: 50px;
+      }
+
+      
+      .three{
+        display: flex;
+        gap: 50px;
+      }
+
+
     </style>
   </head>
   <body>
@@ -63,6 +121,46 @@
       <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
         >devChallenges.io</a
       >.
+    </div>
+
+    <div class="container">
+
+        <div class="header">
+              <h1>We release interesting articles about technology</h1>
+              <image class="svg" src="resources/Seperator.svg" alt="seperator"></image>
+        </div>      
+
+        <div class="image">
+          <div class="one">
+               <div class="image1">
+                  <img src="resources/photo_1.png" alt="image">
+              </div> 
+              <div class="sub">
+                <h4>Unlocking the Power of Cloud Computing A Guide to Scalable Solutions</h4>
+                <p>November 12, 2024</p>
+              </div>
+          </div>
+
+          <div class="two">
+              <div class="image2">
+                  <img src="resources/photo_2.png">
+              </div>
+              <div class="sub">
+                  <h4>The Future of AI How Machine Learning is Revolutionizing Industries</h4>
+                  <p>November 12, 2024</p>
+              </div>
+          </div>
+
+          <div class="three">
+               <div class="image3">  
+                  <image src="resources/photo_3.png" alt="image3">
+              </div> 
+              <div class="sub">
+                  <h4>The Impact of 5G on Business: How Faster Networks are Transforming the Way We Work</h4>
+                  <p>November 12, 2024</p>
+              </div>
+          </div>
+        </div>
     </div>
   </body>
 </html>
